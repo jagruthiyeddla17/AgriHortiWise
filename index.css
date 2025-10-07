@@ -1,0 +1,27 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f4fbe5; /* soft agricultural green */
+  color: #2e4a1d; /* earthy dark green text */
+  scroll-behavior: smooth;
+}
+
+/* Optional: style the scrollbar (nice touch!) */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #a1cf6b;
+  border-radius: 4px;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
